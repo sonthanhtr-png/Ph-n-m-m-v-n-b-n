@@ -1,0 +1,2 @@
+Hãy phân tích yêu cầu người dùng và tạo nội dung phù hợp cho các placeholder Word:
+{{TEN_VAN_BAN}}, {{THOI_GIAN}}, {{DIA_DIEM}}, {{DON_VI}}, {{NOI_DUNG}}, {{NGAY_THANG}}.

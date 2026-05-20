@@ -1,0 +1,1 @@
+Hãy phân tích yêu cầu người dùng và đề xuất dữ liệu cần ghi vào các ô Excel được chỉ định.
